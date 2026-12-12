@@ -1,0 +1,101 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Bounded Agent",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "agent.py"
+      ],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "agent.py"
+        ]
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Test Bounded Agent",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "unittest",
+        "-v"
+      ],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "-m",
+          "unittest",
+          "-v"
+        ]
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Benchmark",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "benchmark.py"
+      ],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "benchmark.py"
+        ]
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Browser demo",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "demo.py"
+      ],
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "demo.py"
+        ]
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "focus": true,
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

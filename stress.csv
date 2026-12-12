@@ -1,0 +1,421 @@
+size,method,query,target,rank_or_zero,shortlist
+62,Index,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+62,Index,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+62,Index,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+62,Index,forward the billing statement,invoice.send,0,
+62,Index,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+62,Index,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,Index,show gross revenue,report.sales,1,report.sales
+62,Index,how much did we sell?,report.sales,0,knowledge.answer
+62,Index,monthly turnover,report.sales,1,report.sales
+62,Index,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,Index,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+62,Index,any active claims?,dispute.list,1,dispute.list
+62,Index,show chargebacks,dispute.list,1,dispute.list
+62,Index,pending cases for user_456,dispute.list,1,dispute.list
+62,Index,list disputes,dispute.list,1,dispute.list|invoice.list|payout.list|subscription.list|plan.list
+62,Index,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+62,Index,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,Index,find supported operations,system.search,1,system.search
+62,Index,show request history,system.search,1,system.search
+62,Index,what can you do?,system.search,0,
+62,Index,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.cancel|invoice.create|invoice.list
+62,Index,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,Index,find the manual,knowledge.answer,1,knowledge.answer
+62,Index,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,Index,walk me through billing,knowledge.answer,0,
+62,Index,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.send|invoice.create
+62,Index,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+62,Index,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.get
+62,Index,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+62,Index,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|capture.list|authorization.capture
+62,Index,reverse this charge,capture.refund,1,capture.refund
+62,Index,get order,order.get,1,order.get|order.create|order.update|order.capture|order.authorize
+62,Index,look up my purchase,order.get,1,order.get
+62,Index,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|webhook.update|webhook.delete
+62,Index,register callback,webhook.create,1,webhook.create
+62,Hybrid,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+62,Hybrid,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,Hybrid,deliver an invoice,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+62,Hybrid,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+62,Hybrid,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,Hybrid,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,Hybrid,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+62,Hybrid,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+62,Hybrid,monthly turnover,report.sales,1,report.sales
+62,Hybrid,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,Hybrid,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.get|dispute.respond
+62,Hybrid,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,Hybrid,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+62,Hybrid,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,Hybrid,list disputes,dispute.list,3,payout.list|plan.list|dispute.list|product.list|invoice.list
+62,Hybrid,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.create|invoice.remind|invoice.send
+62,Hybrid,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,Hybrid,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+62,Hybrid,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+62,Hybrid,what can you do?,system.search,0,
+62,Hybrid,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.search|invoice.create|invoice.remind
+62,Hybrid,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,Hybrid,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+62,Hybrid,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,Hybrid,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+62,Hybrid,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|invoice.search|invoice.create|subscription.cancel
+62,Hybrid,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+62,Hybrid,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.suspend|subscription.create
+62,Hybrid,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+62,Hybrid,refund capture,capture.refund,1,capture.refund|order.capture|authorization.capture|capture.get|capture.list
+62,Hybrid,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+62,Hybrid,get order,order.get,1,order.get|payout.get|order.authorize|order.create|plan.get
+62,Hybrid,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+62,Hybrid,create webhook,webhook.create,1,webhook.create|webhook.list|payout.create|webhook.verify|webhook.get
+62,Hybrid,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+62,Diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.search|invoice.list
+62,Diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,Diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|invoice.search|invoice.list
+62,Diversified,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+62,Diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,Diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,Diversified,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+62,Diversified,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+62,Diversified,monthly turnover,report.sales,1,report.sales
+62,Diversified,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,Diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+62,Diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,Diversified,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+62,Diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,Diversified,list disputes,dispute.list,1,dispute.list|payout.list|invoice.list|plan.list|subscription.list
+62,Diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+62,Diversified,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,Diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+62,Diversified,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+62,Diversified,what can you do?,system.search,0,
+62,Diversified,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.create|invoice.cancel|invoice.search
+62,Diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,Diversified,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+62,Diversified,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,Diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+62,Diversified,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.search|invoice.send
+62,Diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+62,Diversified,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.suspend
+62,Diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+62,Diversified,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|authorization.capture|capture.list
+62,Diversified,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+62,Diversified,get order,order.get,1,order.get|order.create|payout.get|order.update|order.authorize
+62,Diversified,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+62,Diversified,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|payout.create|webhook.update
+62,Diversified,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+500,Index,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|webhook_receipt.send|dispute_audit.send|dispute_balance.send
+500,Index,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+500,Index,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+500,Index,forward the billing statement,invoice.send,0,order_statement.approve|webhook_statement.update|account_statement.list|customer_statement.send|subscription_statement.compare
+500,Index,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+500,Index,What was my total sales volume last month?,report.sales,1,report.sales|system.search|sales_region.verify|sales_export.approve|sales_hold.verify
+500,Index,show gross revenue,report.sales,1,report.sales
+500,Index,how much did we sell?,report.sales,0,knowledge.answer
+500,Index,monthly turnover,report.sales,1,report.sales
+500,Index,sales report,report.sales,1,report.sales|report.balance|report.transactions|sales_region.verify|sales_export.approve
+500,Index,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+500,Index,any active claims?,dispute.list,1,dispute.list
+500,Index,show chargebacks,dispute.list,1,dispute.list
+500,Index,pending cases for user_456,dispute.list,1,dispute.list
+500,Index,list disputes,dispute.list,3,dispute_threshold.list|dispute_fee.list|dispute.list|invoice.list|payout.list
+500,Index,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+500,Index,What’s the status of my last request?,system.search,1,system.search|report.sales
+500,Index,find supported operations,system.search,1,system.search
+500,Index,show request history,system.search,1,system.search|capture_history.unlock|capture_history.export|subscription_history.unlock|webhook_history.remove
+500,Index,what can you do?,system.search,0,
+500,Index,How do I send an invoice?,knowledge.answer,3,invoice_fee.send|invoice.send|knowledge.answer|webhook_receipt.send|dispute_audit.send
+500,Index,explain the refund policy,knowledge.answer,1,knowledge.answer|subscription_policy.cancel|capture_policy.lock|customer_policy.get|capture_policy.update
+500,Index,find the manual,knowledge.answer,1,knowledge.answer
+500,Index,where are your instructions?,knowledge.answer,1,knowledge.answer
+500,Index,walk me through billing,knowledge.answer,0,
+500,Index,cancel invoice,invoice.cancel,4,invoice_fee.cancel|invoice_statement.cancel|invoice_reminder.cancel|invoice.cancel|payout.cancel
+500,Index,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+500,Index,cancel subscription,subscription.cancel,3,subscription_hold.cancel|subscription_policy.cancel|subscription.cancel|payout.cancel|payout_receipt.cancel
+500,Index,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+500,Index,refund capture,capture.refund,2,capture_threshold.refund|capture.refund|subscription_audit.refund|sales_exception.refund|sales_threshold.refund
+500,Index,reverse this charge,capture.refund,1,capture.refund
+500,Index,get order,order.get,3,order_threshold.get|order_audit.get|order.get|invoice.get|dispute.get
+500,Index,look up my purchase,order.get,1,order.get
+500,Index,create webhook,webhook.create,2,webhook_item.create|webhook.create|invoice.create|order.create|payout.create
+500,Index,register callback,webhook.create,1,webhook.create
+500,Hybrid,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|customer_statement.send|account_note.send|transfer_reminder.send
+500,Hybrid,Email my client a bill,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|webhook_statement.send
+500,Hybrid,deliver an invoice,invoice.send,1,invoice.send|invoice.search|invoice.remind|customer_statement.send|invoice.record_payment
+500,Hybrid,forward the billing statement,invoice.send,0,customer_statement.send|portfolio_statement.compare|order_statement.approve|webhook_statement.update|invoice_fee.send
+500,Hybrid,issue a bill to Lee,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|webhook_statement.send
+500,Hybrid,What was my total sales volume last month?,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+500,Hybrid,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|contract_forecast.list
+500,Hybrid,how much did we sell?,report.sales,0,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+500,Hybrid,monthly turnover,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+500,Hybrid,sales report,report.sales,0,sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review|sales_tag.compare
+500,Hybrid,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,Hybrid,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,Hybrid,show chargebacks,dispute.list,1,dispute.list|dispute_threshold.list|dispute_fee.list|payout.list|plan.list
+500,Hybrid,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,Hybrid,list disputes,dispute.list,0,dispute_threshold.list|dispute_fee.list|payout.list|plan.list|product.list
+500,Hybrid,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export
+500,Hybrid,What’s the status of my last request?,system.search,1,system.search|report.sales|contract_history.lock|portfolio_history.unlock|portfolio_history.lock
+500,Hybrid,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+500,Hybrid,show request history,system.search,1,system.search|contract_history.lock|capture_history.unlock|capture_history.export|portfolio_history.unlock
+500,Hybrid,what can you do?,system.search,0,
+500,Hybrid,How do I send an invoice?,knowledge.answer,3,invoice_fee.send|invoice.send|knowledge.answer|customer_statement.send|webhook_statement.send
+500,Hybrid,explain the refund policy,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|capture_policy.lock|payout_policy.export|subscription_policy.cancel
+500,Hybrid,find the manual,knowledge.answer,1,knowledge.answer|customer_policy.get|payout.get|plan.get|product.get
+500,Hybrid,where are your instructions?,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+500,Hybrid,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export|invoice_template.verify
+500,Hybrid,cancel invoice,invoice.cancel,4,invoice_fee.cancel|invoice_reminder.cancel|invoice_statement.cancel|invoice.cancel|payout.cancel
+500,Hybrid,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice_fee.cancel|account_statement.cancel|invoice.send
+500,Hybrid,cancel subscription,subscription.cancel,3,subscription_hold.cancel|subscription_policy.cancel|subscription.cancel|payout.cancel|payout_receipt.cancel
+500,Hybrid,stop recurring payments,subscription.cancel,1,subscription.cancel|subscription_hold.cancel|invoice.record_payment|subscription_policy.cancel|payout.cancel
+500,Hybrid,refund capture,capture.refund,2,capture_threshold.refund|capture.refund|transfer_threshold.refund|portfolio_note.refund|contract_audit.refund
+500,Hybrid,reverse this charge,capture.refund,1,capture.refund|capture_threshold.refund|transfer_threshold.refund|portfolio_note.refund|contract_audit.refund
+500,Hybrid,get order,order.get,3,order_threshold.get|order_audit.get|order.get|payout.get|plan.get
+500,Hybrid,look up my purchase,order.get,1,order.get|order.authorize|order_region.export|order_template.lock|order_forecast.unlock
+500,Hybrid,create webhook,webhook.create,2,webhook_item.create|webhook.create|payout.create|plan.create|product.create
+500,Hybrid,register callback,webhook.create,1,webhook.create|webhook_item.create|payout.create|plan.create|product.create
+500,Diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|webhook_receipt.send|customer_statement.send|dispute_audit.send
+500,Diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|customer_statement.send|invoice_fee.send|webhook_statement.send
+500,Diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|invoice.search|invoice.remind
+500,Diversified,forward the billing statement,invoice.send,0,order_statement.approve|customer_statement.send|webhook_statement.update|portfolio_statement.compare|account_statement.list
+500,Diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|customer_statement.send|invoice_fee.send|webhook_statement.send
+500,Diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search|sales_region.verify|sales_export.approve|sales_hold.verify
+500,Diversified,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|contract_forecast.list
+500,Diversified,how much did we sell?,report.sales,0,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+500,Diversified,monthly turnover,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+500,Diversified,sales report,report.sales,1,report.sales|sales_region.verify|report.balance|sales_export.approve|report.transactions
+500,Diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+500,Diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,Diversified,show chargebacks,dispute.list,1,dispute.list|dispute_threshold.list|dispute_fee.list|payout.list|plan.list
+500,Diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,Diversified,list disputes,dispute.list,2,dispute_threshold.list|dispute.list|dispute_fee.list|payout.list|invoice.list
+500,Diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+500,Diversified,What’s the status of my last request?,system.search,1,system.search|report.sales|contract_history.lock|portfolio_history.unlock|portfolio_history.lock
+500,Diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+500,Diversified,show request history,system.search,1,system.search|capture_history.unlock|capture_history.export|contract_history.lock|subscription_history.unlock
+500,Diversified,what can you do?,system.search,0,
+500,Diversified,How do I send an invoice?,knowledge.answer,3,invoice_fee.send|invoice.send|knowledge.answer|webhook_receipt.send|dispute_audit.send
+500,Diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|subscription_policy.cancel|capture_policy.lock|portfolio_policy.verify|customer_policy.get
+500,Diversified,find the manual,knowledge.answer,1,knowledge.answer|customer_policy.get|payout.get|plan.get|product.get
+500,Diversified,where are your instructions?,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+500,Diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export|invoice_template.verify
+500,Diversified,cancel invoice,invoice.cancel,2,invoice_fee.cancel|invoice.cancel|invoice_statement.cancel|invoice_reminder.cancel|payout.cancel
+500,Diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|invoice_fee.cancel|account_statement.cancel
+500,Diversified,cancel subscription,subscription.cancel,2,subscription_hold.cancel|subscription.cancel|subscription_policy.cancel|payout.cancel|invoice.cancel
+500,Diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|subscription_hold.cancel|subscription_policy.cancel|payout.cancel
+500,Diversified,refund capture,capture.refund,2,capture_threshold.refund|capture.refund|subscription_audit.refund|transfer_threshold.refund|sales_exception.refund
+500,Diversified,reverse this charge,capture.refund,1,capture.refund|capture_threshold.refund|transfer_threshold.refund|portfolio_note.refund|contract_audit.refund
+500,Diversified,get order,order.get,2,order_threshold.get|order.get|order_audit.get|invoice.get|payout.get
+500,Diversified,look up my purchase,order.get,1,order.get|order.authorize|order_region.export|order_template.lock|order_forecast.unlock
+500,Diversified,create webhook,webhook.create,2,webhook_item.create|webhook.create|invoice.create|payout.create|order.create
+500,Diversified,register callback,webhook.create,1,webhook.create|webhook_item.create|payout.create|plan.create|product.create
+1000,Index,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|invoice_recipient.send|invoice_policy.send|invoice_history.send
+1000,Index,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+1000,Index,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+1000,Index,forward the billing statement,invoice.send,0,order_statement.approve|webhook_statement.update|account_statement.list|customer_statement.send|subscription_statement.compare
+1000,Index,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+1000,Index,What was my total sales volume last month?,report.sales,1,report.sales|system.search|sales_region.verify|sales_export.approve|sales_hold.verify
+1000,Index,show gross revenue,report.sales,1,report.sales
+1000,Index,how much did we sell?,report.sales,0,knowledge.answer
+1000,Index,monthly turnover,report.sales,1,report.sales
+1000,Index,sales report,report.sales,1,report.sales|report.balance|report.transactions|sales_region.verify|sales_export.approve
+1000,Index,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+1000,Index,any active claims?,dispute.list,1,dispute.list
+1000,Index,show chargebacks,dispute.list,1,dispute.list
+1000,Index,pending cases for user_456,dispute.list,1,dispute.list
+1000,Index,list disputes,dispute.list,5,dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list|dispute.list
+1000,Index,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+1000,Index,What’s the status of my last request?,system.search,1,system.search|report.sales
+1000,Index,find supported operations,system.search,1,system.search
+1000,Index,show request history,system.search,1,system.search|capture_history.unlock|capture_history.export|subscription_history.unlock|webhook_history.remove
+1000,Index,what can you do?,system.search,0,
+1000,Index,How do I send an invoice?,knowledge.answer,0,invoice_fee.send|invoice_recipient.send|invoice_policy.send|invoice_history.send|invoice_audit.send
+1000,Index,explain the refund policy,knowledge.answer,1,knowledge.answer|subscription_policy.cancel|capture_policy.lock|customer_policy.get|capture_policy.update
+1000,Index,find the manual,knowledge.answer,1,knowledge.answer
+1000,Index,where are your instructions?,knowledge.answer,1,knowledge.answer
+1000,Index,walk me through billing,knowledge.answer,0,
+1000,Index,cancel invoice,invoice.cancel,0,invoice_fee.cancel|invoice_statement.cancel|invoice_reminder.cancel|invoice_approval.cancel|invoice_template.cancel
+1000,Index,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+1000,Index,cancel subscription,subscription.cancel,5,subscription_hold.cancel|subscription_policy.cancel|subscription_forecast.cancel|subscription_audit.cancel|subscription.cancel
+1000,Index,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+1000,Index,refund capture,capture.refund,3,capture_threshold.refund|capture_archive.refund|capture.refund|subscription_audit.refund|sales_exception.refund
+1000,Index,reverse this charge,capture.refund,1,capture.refund
+1000,Index,get order,order.get,5,order_threshold.get|order_audit.get|order_template.get|order_tag.get|order.get
+1000,Index,look up my purchase,order.get,1,order.get
+1000,Index,create webhook,webhook.create,0,webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create|webhook_region.create
+1000,Index,register callback,webhook.create,1,webhook.create
+1000,Hybrid,Send an invoice for $50 to,invoice.send,3,invoice_fee.send|invoice_recipient.send|invoice.send|customer_statement.send|invoice_audit.send
+1000,Hybrid,Email my client a bill,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|invoice_recipient.send
+1000,Hybrid,deliver an invoice,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|invoice.create
+1000,Hybrid,forward the billing statement,invoice.send,0,customer_statement.send|order_statement.approve|portfolio_statement.compare|webhook_statement.update|invoice_fee.send
+1000,Hybrid,issue a bill to Lee,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|invoice_recipient.send
+1000,Hybrid,What was my total sales volume last month?,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+1000,Hybrid,show gross revenue,report.sales,1,report.sales|sales_fee.list|sales_note.list|sales_policy.list|payout.list
+1000,Hybrid,how much did we sell?,report.sales,0,knowledge.answer|sales_policy.restore|sales_policy.list|portfolio_policy.verify|payout_policy.export
+1000,Hybrid,monthly turnover,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+1000,Hybrid,sales report,report.sales,0,sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review|sales_tag.compare
+1000,Hybrid,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,Hybrid,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,Hybrid,show chargebacks,dispute.list,1,dispute.list|dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list
+1000,Hybrid,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,Hybrid,list disputes,dispute.list,0,dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list|payout.list
+1000,Hybrid,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export
+1000,Hybrid,What’s the status of my last request?,system.search,1,system.search|contract_history.lock|report.sales|portfolio_history.unlock|portfolio_history.lock
+1000,Hybrid,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+1000,Hybrid,show request history,system.search,2,contract_history.lock|system.search|portfolio_history.unlock|capture_history.unlock|portfolio_history.lock
+1000,Hybrid,what can you do?,system.search,0,
+1000,Hybrid,How do I send an invoice?,knowledge.answer,0,invoice_policy.send|invoice_fee.send|invoice_recipient.send|invoice_audit.send|invoice_export.send
+1000,Hybrid,explain the refund policy,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|capture_policy.lock|transfer_policy.lock
+1000,Hybrid,find the manual,knowledge.answer,1,knowledge.answer|customer_policy.get|payout.get|plan.get|product.get
+1000,Hybrid,where are your instructions?,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+1000,Hybrid,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export|invoice_template.verify
+1000,Hybrid,cancel invoice,invoice.cancel,0,invoice_fee.cancel|invoice_reminder.cancel|invoice_approval.cancel|invoice_statement.cancel|invoice_template.cancel
+1000,Hybrid,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice_fee.cancel|account_statement.cancel|invoice.send
+1000,Hybrid,cancel subscription,subscription.cancel,5,subscription_hold.cancel|subscription_forecast.cancel|subscription_policy.cancel|subscription_audit.cancel|subscription.cancel
+1000,Hybrid,stop recurring payments,subscription.cancel,1,subscription.cancel|subscription_hold.cancel|invoice.record_payment|subscription_forecast.cancel|subscription_audit.cancel
+1000,Hybrid,refund capture,capture.refund,3,capture_threshold.refund|capture_archive.refund|capture.refund|transfer_threshold.refund|portfolio_note.refund
+1000,Hybrid,reverse this charge,capture.refund,1,capture.refund|capture_threshold.refund|capture_archive.refund|transfer_threshold.refund|portfolio_note.refund
+1000,Hybrid,get order,order.get,5,order_threshold.get|order_audit.get|order_template.get|order_tag.get|order.get
+1000,Hybrid,look up my purchase,order.get,1,order.get|order.authorize|order_region.export|order_template.lock|order_forecast.unlock
+1000,Hybrid,create webhook,webhook.create,3,webhook_item.create|webhook_schedule.create|webhook.create|webhook_alert.create|webhook_approval.create
+1000,Hybrid,register callback,webhook.create,1,webhook.create|webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create
+1000,Diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|invoice_recipient.send|invoice_policy.send|customer_statement.send
+1000,Diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|customer_statement.send|invoice_fee.send|invoice_recipient.send
+1000,Diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|customer_statement.send|invoice.list
+1000,Diversified,forward the billing statement,invoice.send,0,order_statement.approve|customer_statement.send|webhook_statement.update|account_statement.list|portfolio_statement.compare
+1000,Diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|customer_statement.send|invoice_fee.send|invoice_recipient.send
+1000,Diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search|sales_region.verify|sales_export.approve|sales_hold.verify
+1000,Diversified,show gross revenue,report.sales,1,report.sales|sales_fee.list|sales_note.list|sales_policy.list|payout.list
+1000,Diversified,how much did we sell?,report.sales,0,knowledge.answer|sales_policy.restore|sales_policy.list|portfolio_policy.verify|payout_policy.export
+1000,Diversified,monthly turnover,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+1000,Diversified,sales report,report.sales,1,report.sales|sales_region.verify|report.balance|sales_export.approve|report.transactions
+1000,Diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+1000,Diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,Diversified,show chargebacks,dispute.list,1,dispute.list|dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list
+1000,Diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,Diversified,list disputes,dispute.list,2,dispute_threshold.list|dispute.list|dispute_fee.list|dispute_tag.list|dispute_approval.list
+1000,Diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+1000,Diversified,What’s the status of my last request?,system.search,1,system.search|report.sales|contract_history.lock|portfolio_history.unlock|portfolio_history.lock
+1000,Diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+1000,Diversified,show request history,system.search,1,system.search|capture_history.unlock|contract_history.lock|capture_history.export|subscription_history.unlock
+1000,Diversified,what can you do?,system.search,0,
+1000,Diversified,How do I send an invoice?,knowledge.answer,0,invoice_fee.send|invoice.send|invoice_policy.send|invoice_recipient.send|invoice_history.send
+1000,Diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|subscription_policy.cancel|capture_policy.lock|portfolio_policy.verify|customer_policy.get
+1000,Diversified,find the manual,knowledge.answer,1,knowledge.answer|customer_policy.get|payout.get|plan.get|product.get
+1000,Diversified,where are your instructions?,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+1000,Diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export|invoice_template.verify
+1000,Diversified,cancel invoice,invoice.cancel,2,invoice_fee.cancel|invoice.cancel|invoice_statement.cancel|invoice_reminder.cancel|invoice_approval.cancel
+1000,Diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|invoice_fee.cancel|account_statement.cancel
+1000,Diversified,cancel subscription,subscription.cancel,2,subscription_hold.cancel|subscription.cancel|subscription_policy.cancel|subscription_forecast.cancel|subscription_audit.cancel
+1000,Diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|subscription_hold.cancel|subscription_forecast.cancel|subscription_audit.cancel
+1000,Diversified,refund capture,capture.refund,2,capture_threshold.refund|capture.refund|capture_archive.refund|subscription_audit.refund|transfer_threshold.refund
+1000,Diversified,reverse this charge,capture.refund,1,capture.refund|capture_threshold.refund|capture_archive.refund|transfer_threshold.refund|portfolio_note.refund
+1000,Diversified,get order,order.get,2,order_threshold.get|order.get|order_audit.get|order_template.get|order_tag.get
+1000,Diversified,look up my purchase,order.get,1,order.get|order.authorize|order_region.export|order_template.lock|order_forecast.unlock
+1000,Diversified,create webhook,webhook.create,2,webhook_item.create|webhook.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create
+1000,Diversified,register callback,webhook.create,1,webhook.create|webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create
+5000,Index,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|invoice_recipient.send|invoice_policy.send|invoice_history.send
+5000,Index,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+5000,Index,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+5000,Index,forward the billing statement,invoice.send,0,order_statement.approve|webhook_statement.update|account_statement.list|customer_statement.send|subscription_statement.compare
+5000,Index,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+5000,Index,What was my total sales volume last month?,report.sales,1,report.sales|system.search|sales_region.verify|sales_export.approve|sales_hold.verify
+5000,Index,show gross revenue,report.sales,1,report.sales
+5000,Index,how much did we sell?,report.sales,0,knowledge.answer
+5000,Index,monthly turnover,report.sales,1,report.sales
+5000,Index,sales report,report.sales,1,report.sales|report.balance|report.transactions|sales_region.verify|sales_export.approve
+5000,Index,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+5000,Index,any active claims?,dispute.list,1,dispute.list
+5000,Index,show chargebacks,dispute.list,1,dispute.list
+5000,Index,pending cases for user_456,dispute.list,1,dispute.list
+5000,Index,list disputes,dispute.list,0,dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list|dispute_history.list
+5000,Index,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+5000,Index,What’s the status of my last request?,system.search,1,system.search|report.sales
+5000,Index,find supported operations,system.search,1,system.search
+5000,Index,show request history,system.search,1,system.search|capture_history.unlock|capture_history.export|subscription_history.unlock|webhook_history.remove
+5000,Index,what can you do?,system.search,0,
+5000,Index,How do I send an invoice?,knowledge.answer,1,knowledge.answer|invoice_fee.send|invoice_recipient.send|invoice_policy.send|invoice_history.send
+5000,Index,explain the refund policy,knowledge.answer,1,knowledge.answer|sales_policy.refund|invoice_policy.refund|order_policy.refund|subscription_policy.refund
+5000,Index,find the manual,knowledge.answer,1,knowledge.answer
+5000,Index,where are your instructions?,knowledge.answer,1,knowledge.answer
+5000,Index,walk me through billing,knowledge.answer,0,
+5000,Index,cancel invoice,invoice.cancel,0,invoice_fee.cancel|invoice_statement.cancel|invoice_reminder.cancel|invoice_approval.cancel|invoice_template.cancel
+5000,Index,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+5000,Index,cancel subscription,subscription.cancel,0,subscription_hold.cancel|subscription_policy.cancel|subscription_forecast.cancel|subscription_audit.cancel|subscription_receipt.cancel
+5000,Index,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+5000,Index,refund capture,capture.refund,0,capture_threshold.refund|capture_archive.refund|capture_balance.refund|capture_note.refund|capture_export.refund
+5000,Index,reverse this charge,capture.refund,1,capture.refund
+5000,Index,get order,order.get,0,order_threshold.get|order_audit.get|order_template.get|order_tag.get|order_reminder.get
+5000,Index,look up my purchase,order.get,1,order.get
+5000,Index,create webhook,webhook.create,0,webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create|webhook_region.create
+5000,Index,register callback,webhook.create,1,webhook.create
+5000,Hybrid,Send an invoice for $50 to,invoice.send,0,invoice_fee.send|invoice_recipient.send|invoice_audit.send|invoice_export.send|invoice_alert.send
+5000,Hybrid,Email my client a bill,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|invoice_recipient.send
+5000,Hybrid,deliver an invoice,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|invoice.create
+5000,Hybrid,forward the billing statement,invoice.send,0,customer_statement.send|order_statement.approve|invoice_statement.send|webhook_statement.update|account_statement.list
+5000,Hybrid,issue a bill to Lee,invoice.send,1,invoice.send|customer_statement.send|invoice.cancel|invoice_fee.send|invoice_recipient.send
+5000,Hybrid,What was my total sales volume last month?,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_history.export|system.search
+5000,Hybrid,show gross revenue,report.sales,1,report.sales|sales_fee.list|sales_note.list|sales_approval.list|sales_region.list
+5000,Hybrid,how much did we sell?,report.sales,0,knowledge.answer|sales_policy.restore|sales_policy.search|sales_policy.review|sales_policy.archive
+5000,Hybrid,monthly turnover,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+5000,Hybrid,sales report,report.sales,0,sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review|sales_tag.compare
+5000,Hybrid,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,Hybrid,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,Hybrid,show chargebacks,dispute.list,1,dispute.list|dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list
+5000,Hybrid,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,Hybrid,list disputes,dispute.list,0,dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list|dispute_hold.list
+5000,Hybrid,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export
+5000,Hybrid,What’s the status of my last request?,system.search,1,system.search|contract_history.lock|report.sales|portfolio_history.unlock|portfolio_history.lock
+5000,Hybrid,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+5000,Hybrid,show request history,system.search,0,contract_history.lock|portfolio_history.unlock|portfolio_history.lock|customer_history.review|contract_history.compare
+5000,Hybrid,what can you do?,system.search,0,
+5000,Hybrid,How do I send an invoice?,knowledge.answer,0,invoice_policy.send|invoice_fee.send|invoice_recipient.send|invoice_audit.send|invoice_export.send
+5000,Hybrid,explain the refund policy,knowledge.answer,2,customer_policy.refund|knowledge.answer|payout_policy.refund|portfolio_policy.refund|account_policy.refund
+5000,Hybrid,find the manual,knowledge.answer,1,knowledge.answer|customer_policy.get|transfer_policy.get|portfolio_policy.get|contract_policy.get
+5000,Hybrid,where are your instructions?,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+5000,Hybrid,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export|invoice_template.verify
+5000,Hybrid,cancel invoice,invoice.cancel,0,invoice_fee.cancel|invoice_reminder.cancel|invoice_approval.cancel|invoice_template.cancel|invoice_region.cancel
+5000,Hybrid,void this bill,invoice.cancel,1,invoice.cancel|invoice_fee.cancel|authorization.void|account_statement.cancel|invoice.send
+5000,Hybrid,cancel subscription,subscription.cancel,0,subscription_hold.cancel|subscription_forecast.cancel|subscription_audit.cancel|subscription_receipt.cancel|subscription_attachment.cancel
+5000,Hybrid,stop recurring payments,subscription.cancel,1,subscription.cancel|subscription_hold.cancel|invoice.record_payment|subscription_forecast.cancel|subscription_audit.cancel
+5000,Hybrid,refund capture,capture.refund,0,capture_threshold.refund|capture_archive.refund|capture_note.refund|capture_export.refund|capture_template.refund
+5000,Hybrid,reverse this charge,capture.refund,1,capture.refund|capture_threshold.refund|capture_archive.refund|capture_note.refund|capture_export.refund
+5000,Hybrid,get order,order.get,0,order_threshold.get|order_audit.get|order_template.get|order_tag.get|order_reminder.get
+5000,Hybrid,look up my purchase,order.get,1,order.get|order.authorize|order_region.export|order_template.lock|order_forecast.unlock
+5000,Hybrid,create webhook,webhook.create,0,webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create|webhook_region.create
+5000,Hybrid,register callback,webhook.create,1,webhook.create|webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create
+5000,Diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice_fee.send|invoice_recipient.send|invoice_audit.send|invoice_policy.send
+5000,Diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|customer_statement.send|invoice_fee.send|invoice_recipient.send
+5000,Diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|customer_statement.send|invoice.list
+5000,Diversified,forward the billing statement,invoice.send,0,order_statement.approve|customer_statement.send|webhook_statement.update|account_statement.list|invoice_statement.send
+5000,Diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|customer_statement.send|invoice_fee.send|invoice_recipient.send
+5000,Diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search|sales_region.verify|sales_export.approve|sales_hold.verify
+5000,Diversified,show gross revenue,report.sales,1,report.sales|sales_fee.list|sales_note.list|sales_approval.list|sales_region.list
+5000,Diversified,how much did we sell?,report.sales,0,knowledge.answer|sales_policy.restore|sales_policy.search|sales_policy.review|sales_policy.archive
+5000,Diversified,monthly turnover,report.sales,1,report.sales|sales_region.verify|sales_export.approve|sales_hold.verify|sales_forecast.review
+5000,Diversified,sales report,report.sales,1,report.sales|sales_region.verify|report.balance|sales_export.approve|report.transactions
+5000,Diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+5000,Diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,Diversified,show chargebacks,dispute.list,1,dispute.list|dispute_threshold.list|dispute_fee.list|dispute_tag.list|dispute_approval.list
+5000,Diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,Diversified,list disputes,dispute.list,2,dispute_threshold.list|dispute.list|dispute_fee.list|dispute_tag.list|dispute_approval.list
+5000,Diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+5000,Diversified,What’s the status of my last request?,system.search,1,system.search|report.sales|contract_history.lock|portfolio_history.unlock|portfolio_history.lock
+5000,Diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+5000,Diversified,show request history,system.search,1,system.search|capture_history.unlock|contract_history.lock|capture_history.export|portfolio_history.unlock
+5000,Diversified,what can you do?,system.search,0,
+5000,Diversified,How do I send an invoice?,knowledge.answer,1,knowledge.answer|invoice.send|invoice_policy.send|invoice_fee.send|invoice_recipient.send
+5000,Diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|sales_policy.refund|customer_policy.refund|invoice_policy.refund|order_policy.refund
+5000,Diversified,find the manual,knowledge.answer,1,knowledge.answer|customer_policy.get|transfer_policy.get|portfolio_policy.get|contract_policy.get
+5000,Diversified,where are your instructions?,knowledge.answer,1,knowledge.answer|portfolio_policy.verify|payout_policy.export|transfer_policy.lock|account_policy.review
+5000,Diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice_hold.export|invoice_template.verify
+5000,Diversified,cancel invoice,invoice.cancel,2,invoice_fee.cancel|invoice.cancel|invoice_statement.cancel|invoice_reminder.cancel|invoice_approval.cancel
+5000,Diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice_fee.cancel|invoice.send|account_statement.cancel
+5000,Diversified,cancel subscription,subscription.cancel,2,subscription_hold.cancel|subscription.cancel|subscription_policy.cancel|subscription_forecast.cancel|subscription_audit.cancel
+5000,Diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|subscription_hold.cancel|subscription_forecast.cancel|subscription_audit.cancel
+5000,Diversified,refund capture,capture.refund,2,capture_threshold.refund|capture.refund|capture_archive.refund|capture_balance.refund|capture_note.refund
+5000,Diversified,reverse this charge,capture.refund,1,capture.refund|capture_threshold.refund|capture_archive.refund|capture_note.refund|capture_export.refund
+5000,Diversified,get order,order.get,2,order_threshold.get|order.get|order_audit.get|order_template.get|order_tag.get
+5000,Diversified,look up my purchase,order.get,1,order.get|order.authorize|order_region.export|order_template.lock|order_forecast.unlock
+5000,Diversified,create webhook,webhook.create,2,webhook_item.create|webhook.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create
+5000,Diversified,register callback,webhook.create,1,webhook.create|webhook_item.create|webhook_schedule.create|webhook_alert.create|webhook_approval.create

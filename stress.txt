@@ -1,0 +1,13 @@
+entries method top1 top5 queries
+62 Index 30 31 35
+62 Hybrid 29 33 35
+62 Diversified 30 33 35
+500 Index 24 31 35
+500 Hybrid 23 29 35
+500 Diversified 24 31 35
+1000 Index 24 28 35
+1000 Hybrid 21 27 35
+1000 Diversified 24 30 35
+5000 Index 25 25 35
+5000 Hybrid 20 21 35
+5000 Diversified 25 31 35

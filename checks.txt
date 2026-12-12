@@ -1,0 +1,25 @@
+PASS How much did we sell last month? -> USD 175.00
+PASS What were my sales in EUR last month? -> EUR 95.00
+PASS What were my net sales last month after refunds? -> USD 165.00
+PASS Are there active disputes for user_123? -> D-17
+PASS How do I delete an invoice? -> cannot delete
+PASS Please send a $50 invoice to alex@example.com -> Draft USD 50.00 to alex@example.com
+PASS Please mail a USD 32.10 bill to audit@example.org -> Draft USD 32.10 to audit@example.org
+PASS Show both net and gross revenue in euros for the prior month -> EUR 90.00
+PASS Can you show me sales for the previous calendar month in GBP? -> Supported filters
+PASS Show unresolved chargebacks for user_456 -> none
+PASS List outstanding claims for user_999 -> linked
+PASS Show open disputes for user_123 and user_456 -> one linked
+PASS What is net sales? -> MET-03
+PASS How can I void an invoice? -> INV-03
+PASS Explain the refund policy -> REF-01
+PASS How do I send an invoice? -> INV-01
+PASS What can you do? -> Catalog
+PASS What happened to my last request? -> No prior request
+PASS Do not send an invoice for $23 to alex@example.com -> No action
+PASS Send an invoice for $25 to a..b@example.org -> Use
+PASS Show me gross sales for yesterday -> previous calendar month
+PASS Send an invoice for $0 to a@example.com -> positive
+PASS Can you issue an invoice for USD 12.05 to beta@example.net? -> Draft USD 12.05
+PASS What were our sales in EUR and USD last month? -> one currency
+24/24 passed

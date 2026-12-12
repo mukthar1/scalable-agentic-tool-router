@@ -1,0 +1,9 @@
+{
+  "INV-01": ["send issue email invoice bill", "To send an invoice, supply a USD amount and recipient email. Review the draft and confirm its reference."],
+  "INV-02": ["delete remove erase invoice draft", "This simulator cannot delete invoices. To discard a pending draft, enter cancel followed by its reference. The audit record stays in place."],
+  "INV-03": ["cancel void invoice draft", "Enter cancel followed by the reference of a pending draft. Sent invoices cannot be cancelled here."],
+  "MET-02": ["gross sales volume turnover revenue", "Gross sales include completed sales before fees and refunds. The reporting window is the previous calendar month."],
+  "MET-03": ["net sales after refunds", "Here net sales means completed sales less refunds booked during the same month, before processing fees."],
+  "DSP-03": ["open active disputes chargebacks claims", "Open disputes are matched to one linked customer ID. An unknown ID requires account verification."],
+  "REF-01": ["refund policy refunds eligibility", "This demo reports refunds already recorded. It cannot issue refunds or determine a merchant’s refund eligibility rules."]
+}

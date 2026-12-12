@@ -1,0 +1,17 @@
+entries strategy top1 top5 total p95_ms
+62 flat 30 31 35 0.012
+62 grouped 30 31 35 0.008
+62 fusion 29 33 35 0.044
+62 diversified 30 33 35 0.055
+500 flat 23 23 35 0.04
+500 grouped 30 31 35 0.008
+500 fusion 29 33 35 0.023
+500 diversified 30 33 35 0.039
+1000 flat 23 23 35 0.069
+1000 grouped 30 31 35 0.008
+1000 fusion 29 33 35 0.022
+1000 diversified 30 33 35 0.039
+5000 flat 23 23 35 0.352
+5000 grouped 30 31 35 0.008
+5000 fusion 29 33 35 0.033
+5000 diversified 30 33 35 0.041

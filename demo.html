@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounded Agent · Almukthar S</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw;max-width:1120px;background:#f3f6f6;color:#163346;font:16px/1.55 system-ui}
+header,form{display:flex;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:1px solid #cfdad9;padding-bottom:18px}
+small,strong{color:#087566;font-weight:650}h1{letter-spacing:-1.4px;font-size:32px;margin:0}main{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:22px}
+section,aside{border:1px solid #d7e2df;padding:22px;border-radius:14px;background:white;min-width:0}
+button,input{border-radius:8px;padding:12px;font:inherit;border:1px solid #c7dad5;background:white;color:inherit}
+button{cursor:pointer;font-size:14px;margin:3px 0;text-align:left}button:hover{background:#def1ed}
+input{width:100%;min-width:0}form button{background:#087566;color:white;padding:14px 20px}form button:hover{background:#10564e}
+#chat{height:330px;overflow:auto;margin:15px 0;border-block:1px solid #e6eeec;padding:10px 0}
+p{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;border-radius:10px;margin:8px 0;background:#f1f5f5}
+.me{background:#d6ede7;margin-left:12%}ol{padding-left:24px;overflow-wrap:anywhere}li{margin-bottom:10px}
+@media(max-width:750px){main{grid-template-columns:1fr}h1{font-size:24px}section,aside{padding:14px}}
+</style>
+<header><div><small>PAYMENTS SIMULATOR</small><h1>Bounded Agent</h1></div>Almukthar S</header>
+<main><section><strong>Try a request</strong><br>
+<button>Send a $50 invoice to alex@example.com</button>
+<button>Show net sales in EUR last month</button>
+<button>Any active disputes for user_123?</button>
+<button>How do I cancel an invoice?</button>
+<button>What’s the status of my last request?</button>
+<div id="chat" role="log"><p>Use sample data only. All actions stay in this simulation.</p></div>
+<form><input aria-label="Request" maxlength="500" placeholder="Ask a question or enter a confirmation" required><button>Send</button></form>
+</section><aside><strong>Latest decision</strong><p id="result">Waiting for a request</p>
+<strong>Retrieved candidates</strong><ol id="hits"></ol>
+<small>Up to five results. Explicit rules can override ranking. Time includes local processing only.</small></aside></main>
+<script>
+const form=document.querySelector('form'),input=document.querySelector('input'),chat=document.querySelector('#chat');
+let busy=false;
+function line(text,style=''){const p=document.createElement('p');p.className=style;p.textContent=text;chat.append(p);chat.scrollTop=chat.scrollHeight;}
+document.querySelectorAll('section>button').forEach(b=>b.onclick=()=>{if(!busy){input.value=b.textContent;form.requestSubmit();}});
+form.onsubmit=async e=>{
+ e.preventDefault();if(busy||!input.value.trim())return;busy=true;
+ const text=input.value;line(text,'me');input.value='';
+ try{
+ const r=await fetch('/chat',{method:'POST',headers:{'X-Session':'SESSION_TOKEN'},body:text});
+ if(!r.ok)throw Error();
+ const d=await r.json();line(d.reply);
+ document.querySelector('#result').textContent=[d.trace.route||'Unresolved',d.trace.status,d.ms+' ms'].join('\n');
+ const list=document.querySelector('#hits');list.replaceChildren();
+ for(const key of d.trace.candidates){const li=document.createElement('li');li.textContent=key;list.append(li);}
+ }catch{line('Request failed. Check the local demo process.');}
+ finally{busy=false;input.focus();}
+};
+</script></html>

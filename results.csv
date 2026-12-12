@@ -1,0 +1,561 @@
+entries,strategy,query,expected,rank_or_zero,shortlist
+62,flat,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+62,flat,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+62,flat,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+62,flat,forward the billing statement,invoice.send,0,
+62,flat,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+62,flat,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,flat,show gross revenue,report.sales,1,report.sales
+62,flat,how much did we sell?,report.sales,0,knowledge.answer
+62,flat,monthly turnover,report.sales,1,report.sales
+62,flat,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,flat,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+62,flat,any active claims?,dispute.list,1,dispute.list
+62,flat,show chargebacks,dispute.list,1,dispute.list
+62,flat,pending cases for user_456,dispute.list,1,dispute.list
+62,flat,list disputes,dispute.list,1,dispute.list|invoice.list|payout.list|subscription.list|plan.list
+62,flat,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+62,flat,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,flat,find supported operations,system.search,1,system.search
+62,flat,show request history,system.search,1,system.search
+62,flat,what can you do?,system.search,0,
+62,flat,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.cancel|invoice.create|invoice.list
+62,flat,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,flat,find the manual,knowledge.answer,1,knowledge.answer
+62,flat,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,flat,walk me through billing,knowledge.answer,0,
+62,flat,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.send|invoice.create
+62,flat,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+62,flat,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.get
+62,flat,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+62,flat,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|capture.list|authorization.capture
+62,flat,reverse this charge,capture.refund,1,capture.refund
+62,flat,get order,order.get,1,order.get|order.create|order.update|order.capture|order.authorize
+62,flat,look up my purchase,order.get,1,order.get
+62,flat,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|webhook.update|webhook.delete
+62,flat,register callback,webhook.create,1,webhook.create
+62,grouped,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+62,grouped,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+62,grouped,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+62,grouped,forward the billing statement,invoice.send,0,
+62,grouped,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+62,grouped,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,grouped,show gross revenue,report.sales,1,report.sales
+62,grouped,how much did we sell?,report.sales,0,knowledge.answer
+62,grouped,monthly turnover,report.sales,1,report.sales
+62,grouped,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,grouped,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+62,grouped,any active claims?,dispute.list,1,dispute.list
+62,grouped,show chargebacks,dispute.list,1,dispute.list
+62,grouped,pending cases for user_456,dispute.list,1,dispute.list
+62,grouped,list disputes,dispute.list,1,dispute.list|invoice.list|payout.list|subscription.list|plan.list
+62,grouped,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+62,grouped,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,grouped,find supported operations,system.search,1,system.search
+62,grouped,show request history,system.search,1,system.search
+62,grouped,what can you do?,system.search,0,
+62,grouped,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.cancel|invoice.create|invoice.list
+62,grouped,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,grouped,find the manual,knowledge.answer,1,knowledge.answer
+62,grouped,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,grouped,walk me through billing,knowledge.answer,0,
+62,grouped,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.send|invoice.create
+62,grouped,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+62,grouped,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.get
+62,grouped,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+62,grouped,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|capture.list|authorization.capture
+62,grouped,reverse this charge,capture.refund,1,capture.refund
+62,grouped,get order,order.get,1,order.get|order.create|order.update|order.capture|order.authorize
+62,grouped,look up my purchase,order.get,1,order.get
+62,grouped,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|webhook.update|webhook.delete
+62,grouped,register callback,webhook.create,1,webhook.create
+62,fusion,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+62,fusion,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,fusion,deliver an invoice,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+62,fusion,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+62,fusion,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,fusion,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,fusion,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+62,fusion,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+62,fusion,monthly turnover,report.sales,1,report.sales
+62,fusion,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,fusion,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.get|dispute.respond
+62,fusion,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,fusion,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+62,fusion,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,fusion,list disputes,dispute.list,3,payout.list|plan.list|dispute.list|product.list|invoice.list
+62,fusion,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.create|invoice.remind|invoice.send
+62,fusion,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,fusion,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+62,fusion,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+62,fusion,what can you do?,system.search,0,
+62,fusion,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.search|invoice.create|invoice.remind
+62,fusion,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,fusion,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+62,fusion,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,fusion,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+62,fusion,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|invoice.search|invoice.create|subscription.cancel
+62,fusion,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+62,fusion,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.suspend|subscription.create
+62,fusion,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+62,fusion,refund capture,capture.refund,1,capture.refund|order.capture|authorization.capture|capture.get|capture.list
+62,fusion,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+62,fusion,get order,order.get,1,order.get|payout.get|order.authorize|order.create|plan.get
+62,fusion,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+62,fusion,create webhook,webhook.create,1,webhook.create|webhook.list|payout.create|webhook.verify|webhook.get
+62,fusion,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+62,diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.search|invoice.list
+62,diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|invoice.search|invoice.list
+62,diversified,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+62,diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+62,diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+62,diversified,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+62,diversified,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+62,diversified,monthly turnover,report.sales,1,report.sales
+62,diversified,sales report,report.sales,1,report.sales|report.balance|report.transactions
+62,diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+62,diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,diversified,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+62,diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+62,diversified,list disputes,dispute.list,1,dispute.list|payout.list|invoice.list|plan.list|subscription.list
+62,diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+62,diversified,What’s the status of my last request?,system.search,1,system.search|report.sales
+62,diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+62,diversified,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+62,diversified,what can you do?,system.search,0,
+62,diversified,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.create|invoice.cancel|invoice.search
+62,diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+62,diversified,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+62,diversified,where are your instructions?,knowledge.answer,1,knowledge.answer
+62,diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+62,diversified,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.search|invoice.send
+62,diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+62,diversified,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.suspend
+62,diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+62,diversified,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|authorization.capture|capture.list
+62,diversified,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+62,diversified,get order,order.get,1,order.get|order.create|payout.get|order.update|order.authorize
+62,diversified,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+62,diversified,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|payout.create|webhook.update
+62,diversified,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+500,flat,Send an invoice for $50 to,invoice.send,1,invoice.send|service1.invoice.send|service2.invoice.send|service3.invoice.send|service4.invoice.send
+500,flat,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+500,flat,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+500,flat,forward the billing statement,invoice.send,0,
+500,flat,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+500,flat,What was my total sales volume last month?,report.sales,1,report.sales|service1.report.sales|service2.report.sales|service3.report.sales|service4.report.sales
+500,flat,show gross revenue,report.sales,1,report.sales
+500,flat,how much did we sell?,report.sales,0,knowledge.answer
+500,flat,monthly turnover,report.sales,1,report.sales
+500,flat,sales report,report.sales,0,service1.report.sales|service2.report.sales|service3.report.sales|service4.report.sales|service5.report.sales
+500,flat,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+500,flat,any active claims?,dispute.list,1,dispute.list
+500,flat,show chargebacks,dispute.list,1,dispute.list
+500,flat,pending cases for user_456,dispute.list,1,dispute.list
+500,flat,list disputes,dispute.list,0,service1.dispute.list|service2.dispute.list|service3.dispute.list|service4.dispute.list|service5.dispute.list
+500,flat,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+500,flat,What’s the status of my last request?,system.search,1,system.search|report.sales
+500,flat,find supported operations,system.search,1,system.search
+500,flat,show request history,system.search,1,system.search
+500,flat,what can you do?,system.search,0,
+500,flat,How do I send an invoice?,knowledge.answer,0,service1.invoice.send|service2.invoice.send|service3.invoice.send|service4.invoice.send|service5.invoice.send
+500,flat,explain the refund policy,knowledge.answer,1,knowledge.answer|service1.capture.refund|service2.capture.refund|service3.capture.refund|service4.capture.refund
+500,flat,find the manual,knowledge.answer,1,knowledge.answer
+500,flat,where are your instructions?,knowledge.answer,1,knowledge.answer
+500,flat,walk me through billing,knowledge.answer,0,
+500,flat,cancel invoice,invoice.cancel,0,service1.invoice.cancel|service2.invoice.cancel|service3.invoice.cancel|service4.invoice.cancel|service5.invoice.cancel
+500,flat,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|service1.authorization.void|service2.authorization.void|service3.authorization.void
+500,flat,cancel subscription,subscription.cancel,0,service1.subscription.cancel|service2.subscription.cancel|service3.subscription.cancel|service4.subscription.cancel|service5.subscription.cancel
+500,flat,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|service1.invoice.record_payment|service2.invoice.record_payment|service3.invoice.record_payment
+500,flat,refund capture,capture.refund,0,service1.capture.refund|service2.capture.refund|service3.capture.refund|service4.capture.refund|service5.capture.refund
+500,flat,reverse this charge,capture.refund,1,capture.refund
+500,flat,get order,order.get,0,service1.order.get|service2.order.get|service3.order.get|service4.order.get|service5.order.get
+500,flat,look up my purchase,order.get,1,order.get
+500,flat,create webhook,webhook.create,0,service1.webhook.create|service2.webhook.create|service3.webhook.create|service4.webhook.create|service5.webhook.create
+500,flat,register callback,webhook.create,1,webhook.create
+500,grouped,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+500,grouped,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+500,grouped,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+500,grouped,forward the billing statement,invoice.send,0,
+500,grouped,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+500,grouped,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+500,grouped,show gross revenue,report.sales,1,report.sales
+500,grouped,how much did we sell?,report.sales,0,knowledge.answer
+500,grouped,monthly turnover,report.sales,1,report.sales
+500,grouped,sales report,report.sales,1,report.sales|report.balance|report.transactions
+500,grouped,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+500,grouped,any active claims?,dispute.list,1,dispute.list
+500,grouped,show chargebacks,dispute.list,1,dispute.list
+500,grouped,pending cases for user_456,dispute.list,1,dispute.list
+500,grouped,list disputes,dispute.list,1,dispute.list|invoice.list|payout.list|subscription.list|plan.list
+500,grouped,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+500,grouped,What’s the status of my last request?,system.search,1,system.search|report.sales
+500,grouped,find supported operations,system.search,1,system.search
+500,grouped,show request history,system.search,1,system.search
+500,grouped,what can you do?,system.search,0,
+500,grouped,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.cancel|invoice.create|invoice.list
+500,grouped,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+500,grouped,find the manual,knowledge.answer,1,knowledge.answer
+500,grouped,where are your instructions?,knowledge.answer,1,knowledge.answer
+500,grouped,walk me through billing,knowledge.answer,0,
+500,grouped,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.send|invoice.create
+500,grouped,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+500,grouped,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.get
+500,grouped,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+500,grouped,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|capture.list|authorization.capture
+500,grouped,reverse this charge,capture.refund,1,capture.refund
+500,grouped,get order,order.get,1,order.get|order.create|order.update|order.capture|order.authorize
+500,grouped,look up my purchase,order.get,1,order.get
+500,grouped,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|webhook.update|webhook.delete
+500,grouped,register callback,webhook.create,1,webhook.create
+500,fusion,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+500,fusion,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+500,fusion,deliver an invoice,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+500,fusion,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+500,fusion,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+500,fusion,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+500,fusion,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+500,fusion,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+500,fusion,monthly turnover,report.sales,1,report.sales
+500,fusion,sales report,report.sales,1,report.sales|report.balance|report.transactions
+500,fusion,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.get|dispute.respond
+500,fusion,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,fusion,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+500,fusion,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,fusion,list disputes,dispute.list,3,payout.list|plan.list|dispute.list|product.list|invoice.list
+500,fusion,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.create|invoice.remind|invoice.send
+500,fusion,What’s the status of my last request?,system.search,1,system.search|report.sales
+500,fusion,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+500,fusion,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+500,fusion,what can you do?,system.search,0,
+500,fusion,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.search|invoice.create|invoice.remind
+500,fusion,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+500,fusion,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+500,fusion,where are your instructions?,knowledge.answer,1,knowledge.answer
+500,fusion,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+500,fusion,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|invoice.search|invoice.create|subscription.cancel
+500,fusion,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+500,fusion,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.suspend|subscription.create
+500,fusion,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+500,fusion,refund capture,capture.refund,1,capture.refund|order.capture|authorization.capture|capture.get|capture.list
+500,fusion,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+500,fusion,get order,order.get,1,order.get|payout.get|order.authorize|order.create|plan.get
+500,fusion,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+500,fusion,create webhook,webhook.create,1,webhook.create|webhook.list|payout.create|webhook.verify|webhook.get
+500,fusion,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+500,diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.search|invoice.list
+500,diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+500,diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|invoice.search|invoice.list
+500,diversified,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+500,diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+500,diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+500,diversified,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+500,diversified,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+500,diversified,monthly turnover,report.sales,1,report.sales
+500,diversified,sales report,report.sales,1,report.sales|report.balance|report.transactions
+500,diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+500,diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,diversified,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+500,diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+500,diversified,list disputes,dispute.list,1,dispute.list|payout.list|invoice.list|plan.list|subscription.list
+500,diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+500,diversified,What’s the status of my last request?,system.search,1,system.search|report.sales
+500,diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+500,diversified,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+500,diversified,what can you do?,system.search,0,
+500,diversified,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.create|invoice.cancel|invoice.search
+500,diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+500,diversified,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+500,diversified,where are your instructions?,knowledge.answer,1,knowledge.answer
+500,diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+500,diversified,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.search|invoice.send
+500,diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+500,diversified,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.suspend
+500,diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+500,diversified,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|authorization.capture|capture.list
+500,diversified,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+500,diversified,get order,order.get,1,order.get|order.create|payout.get|order.update|order.authorize
+500,diversified,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+500,diversified,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|payout.create|webhook.update
+500,diversified,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+1000,flat,Send an invoice for $50 to,invoice.send,1,invoice.send|service1.invoice.send|service2.invoice.send|service3.invoice.send|service4.invoice.send
+1000,flat,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+1000,flat,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+1000,flat,forward the billing statement,invoice.send,0,
+1000,flat,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+1000,flat,What was my total sales volume last month?,report.sales,1,report.sales|service1.report.sales|service2.report.sales|service3.report.sales|service4.report.sales
+1000,flat,show gross revenue,report.sales,1,report.sales
+1000,flat,how much did we sell?,report.sales,0,knowledge.answer
+1000,flat,monthly turnover,report.sales,1,report.sales
+1000,flat,sales report,report.sales,0,service1.report.sales|service2.report.sales|service3.report.sales|service4.report.sales|service5.report.sales
+1000,flat,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+1000,flat,any active claims?,dispute.list,1,dispute.list
+1000,flat,show chargebacks,dispute.list,1,dispute.list
+1000,flat,pending cases for user_456,dispute.list,1,dispute.list
+1000,flat,list disputes,dispute.list,0,service1.dispute.list|service2.dispute.list|service3.dispute.list|service4.dispute.list|service5.dispute.list
+1000,flat,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+1000,flat,What’s the status of my last request?,system.search,1,system.search|report.sales
+1000,flat,find supported operations,system.search,1,system.search
+1000,flat,show request history,system.search,1,system.search
+1000,flat,what can you do?,system.search,0,
+1000,flat,How do I send an invoice?,knowledge.answer,0,service1.invoice.send|service2.invoice.send|service3.invoice.send|service4.invoice.send|service5.invoice.send
+1000,flat,explain the refund policy,knowledge.answer,1,knowledge.answer|service1.capture.refund|service2.capture.refund|service3.capture.refund|service4.capture.refund
+1000,flat,find the manual,knowledge.answer,1,knowledge.answer
+1000,flat,where are your instructions?,knowledge.answer,1,knowledge.answer
+1000,flat,walk me through billing,knowledge.answer,0,
+1000,flat,cancel invoice,invoice.cancel,0,service1.invoice.cancel|service2.invoice.cancel|service3.invoice.cancel|service4.invoice.cancel|service5.invoice.cancel
+1000,flat,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|service1.authorization.void|service2.authorization.void|service3.authorization.void
+1000,flat,cancel subscription,subscription.cancel,0,service1.subscription.cancel|service2.subscription.cancel|service3.subscription.cancel|service4.subscription.cancel|service5.subscription.cancel
+1000,flat,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|service1.invoice.record_payment|service2.invoice.record_payment|service3.invoice.record_payment
+1000,flat,refund capture,capture.refund,0,service1.capture.refund|service2.capture.refund|service3.capture.refund|service4.capture.refund|service5.capture.refund
+1000,flat,reverse this charge,capture.refund,1,capture.refund
+1000,flat,get order,order.get,0,service1.order.get|service2.order.get|service3.order.get|service4.order.get|service5.order.get
+1000,flat,look up my purchase,order.get,1,order.get
+1000,flat,create webhook,webhook.create,0,service1.webhook.create|service2.webhook.create|service3.webhook.create|service4.webhook.create|service5.webhook.create
+1000,flat,register callback,webhook.create,1,webhook.create
+1000,grouped,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+1000,grouped,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+1000,grouped,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+1000,grouped,forward the billing statement,invoice.send,0,
+1000,grouped,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+1000,grouped,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+1000,grouped,show gross revenue,report.sales,1,report.sales
+1000,grouped,how much did we sell?,report.sales,0,knowledge.answer
+1000,grouped,monthly turnover,report.sales,1,report.sales
+1000,grouped,sales report,report.sales,1,report.sales|report.balance|report.transactions
+1000,grouped,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+1000,grouped,any active claims?,dispute.list,1,dispute.list
+1000,grouped,show chargebacks,dispute.list,1,dispute.list
+1000,grouped,pending cases for user_456,dispute.list,1,dispute.list
+1000,grouped,list disputes,dispute.list,1,dispute.list|invoice.list|payout.list|subscription.list|plan.list
+1000,grouped,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+1000,grouped,What’s the status of my last request?,system.search,1,system.search|report.sales
+1000,grouped,find supported operations,system.search,1,system.search
+1000,grouped,show request history,system.search,1,system.search
+1000,grouped,what can you do?,system.search,0,
+1000,grouped,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.cancel|invoice.create|invoice.list
+1000,grouped,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+1000,grouped,find the manual,knowledge.answer,1,knowledge.answer
+1000,grouped,where are your instructions?,knowledge.answer,1,knowledge.answer
+1000,grouped,walk me through billing,knowledge.answer,0,
+1000,grouped,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.send|invoice.create
+1000,grouped,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+1000,grouped,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.get
+1000,grouped,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+1000,grouped,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|capture.list|authorization.capture
+1000,grouped,reverse this charge,capture.refund,1,capture.refund
+1000,grouped,get order,order.get,1,order.get|order.create|order.update|order.capture|order.authorize
+1000,grouped,look up my purchase,order.get,1,order.get
+1000,grouped,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|webhook.update|webhook.delete
+1000,grouped,register callback,webhook.create,1,webhook.create
+1000,fusion,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+1000,fusion,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+1000,fusion,deliver an invoice,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+1000,fusion,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+1000,fusion,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+1000,fusion,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+1000,fusion,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+1000,fusion,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+1000,fusion,monthly turnover,report.sales,1,report.sales
+1000,fusion,sales report,report.sales,1,report.sales|report.balance|report.transactions
+1000,fusion,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.get|dispute.respond
+1000,fusion,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,fusion,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+1000,fusion,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,fusion,list disputes,dispute.list,3,payout.list|plan.list|dispute.list|product.list|invoice.list
+1000,fusion,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.create|invoice.remind|invoice.send
+1000,fusion,What’s the status of my last request?,system.search,1,system.search|report.sales
+1000,fusion,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+1000,fusion,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+1000,fusion,what can you do?,system.search,0,
+1000,fusion,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.search|invoice.create|invoice.remind
+1000,fusion,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+1000,fusion,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+1000,fusion,where are your instructions?,knowledge.answer,1,knowledge.answer
+1000,fusion,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+1000,fusion,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|invoice.search|invoice.create|subscription.cancel
+1000,fusion,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+1000,fusion,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.suspend|subscription.create
+1000,fusion,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+1000,fusion,refund capture,capture.refund,1,capture.refund|order.capture|authorization.capture|capture.get|capture.list
+1000,fusion,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+1000,fusion,get order,order.get,1,order.get|payout.get|order.authorize|order.create|plan.get
+1000,fusion,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+1000,fusion,create webhook,webhook.create,1,webhook.create|webhook.list|payout.create|webhook.verify|webhook.get
+1000,fusion,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+1000,diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.search|invoice.list
+1000,diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+1000,diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|invoice.search|invoice.list
+1000,diversified,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+1000,diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+1000,diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+1000,diversified,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+1000,diversified,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+1000,diversified,monthly turnover,report.sales,1,report.sales
+1000,diversified,sales report,report.sales,1,report.sales|report.balance|report.transactions
+1000,diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+1000,diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,diversified,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+1000,diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+1000,diversified,list disputes,dispute.list,1,dispute.list|payout.list|invoice.list|plan.list|subscription.list
+1000,diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+1000,diversified,What’s the status of my last request?,system.search,1,system.search|report.sales
+1000,diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+1000,diversified,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+1000,diversified,what can you do?,system.search,0,
+1000,diversified,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.create|invoice.cancel|invoice.search
+1000,diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+1000,diversified,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+1000,diversified,where are your instructions?,knowledge.answer,1,knowledge.answer
+1000,diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+1000,diversified,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.search|invoice.send
+1000,diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+1000,diversified,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.suspend
+1000,diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+1000,diversified,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|authorization.capture|capture.list
+1000,diversified,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+1000,diversified,get order,order.get,1,order.get|order.create|payout.get|order.update|order.authorize
+1000,diversified,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+1000,diversified,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|payout.create|webhook.update
+1000,diversified,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+5000,flat,Send an invoice for $50 to,invoice.send,1,invoice.send|service1.invoice.send|service2.invoice.send|service3.invoice.send|service4.invoice.send
+5000,flat,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+5000,flat,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+5000,flat,forward the billing statement,invoice.send,0,
+5000,flat,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+5000,flat,What was my total sales volume last month?,report.sales,1,report.sales|system.search|service1.report.sales|service2.report.sales|service3.report.sales
+5000,flat,show gross revenue,report.sales,1,report.sales
+5000,flat,how much did we sell?,report.sales,0,knowledge.answer
+5000,flat,monthly turnover,report.sales,1,report.sales
+5000,flat,sales report,report.sales,0,service1.report.sales|service2.report.sales|service3.report.sales|service4.report.sales|service5.report.sales
+5000,flat,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+5000,flat,any active claims?,dispute.list,1,dispute.list
+5000,flat,show chargebacks,dispute.list,1,dispute.list
+5000,flat,pending cases for user_456,dispute.list,1,dispute.list
+5000,flat,list disputes,dispute.list,0,service1.dispute.list|service2.dispute.list|service3.dispute.list|service4.dispute.list|service5.dispute.list
+5000,flat,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+5000,flat,What’s the status of my last request?,system.search,1,system.search|report.sales
+5000,flat,find supported operations,system.search,1,system.search
+5000,flat,show request history,system.search,1,system.search
+5000,flat,what can you do?,system.search,0,
+5000,flat,How do I send an invoice?,knowledge.answer,0,service1.invoice.send|service2.invoice.send|service3.invoice.send|service4.invoice.send|service5.invoice.send
+5000,flat,explain the refund policy,knowledge.answer,1,knowledge.answer|service1.capture.refund|service2.capture.refund|service3.capture.refund|service4.capture.refund
+5000,flat,find the manual,knowledge.answer,1,knowledge.answer
+5000,flat,where are your instructions?,knowledge.answer,1,knowledge.answer
+5000,flat,walk me through billing,knowledge.answer,0,
+5000,flat,cancel invoice,invoice.cancel,0,service1.invoice.cancel|service2.invoice.cancel|service3.invoice.cancel|service4.invoice.cancel|service5.invoice.cancel
+5000,flat,void this bill,invoice.cancel,1,invoice.cancel|invoice.send|authorization.void|service1.authorization.void|service2.authorization.void
+5000,flat,cancel subscription,subscription.cancel,0,service1.subscription.cancel|service2.subscription.cancel|service3.subscription.cancel|service4.subscription.cancel|service5.subscription.cancel
+5000,flat,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|service1.invoice.record_payment|service2.invoice.record_payment|service3.invoice.record_payment
+5000,flat,refund capture,capture.refund,0,service1.capture.refund|service2.capture.refund|service3.capture.refund|service4.capture.refund|service5.capture.refund
+5000,flat,reverse this charge,capture.refund,1,capture.refund
+5000,flat,get order,order.get,0,service1.order.get|service2.order.get|service3.order.get|service4.order.get|service5.order.get
+5000,flat,look up my purchase,order.get,1,order.get
+5000,flat,create webhook,webhook.create,0,service1.webhook.create|service2.webhook.create|service3.webhook.create|service4.webhook.create|service5.webhook.create
+5000,flat,register callback,webhook.create,1,webhook.create
+5000,grouped,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+5000,grouped,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel
+5000,grouped,deliver an invoice,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.list|invoice.search
+5000,grouped,forward the billing statement,invoice.send,0,
+5000,grouped,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel
+5000,grouped,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+5000,grouped,show gross revenue,report.sales,1,report.sales
+5000,grouped,how much did we sell?,report.sales,0,knowledge.answer
+5000,grouped,monthly turnover,report.sales,1,report.sales
+5000,grouped,sales report,report.sales,1,report.sales|report.balance|report.transactions
+5000,grouped,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+5000,grouped,any active claims?,dispute.list,1,dispute.list
+5000,grouped,show chargebacks,dispute.list,1,dispute.list
+5000,grouped,pending cases for user_456,dispute.list,1,dispute.list
+5000,grouped,list disputes,dispute.list,1,dispute.list|invoice.list|payout.list|subscription.list|plan.list
+5000,grouped,What tools are available for managing invoices?,system.search,1,system.search|invoice.send|invoice.cancel|invoice.create|invoice.list
+5000,grouped,What’s the status of my last request?,system.search,1,system.search|report.sales
+5000,grouped,find supported operations,system.search,1,system.search
+5000,grouped,show request history,system.search,1,system.search
+5000,grouped,what can you do?,system.search,0,
+5000,grouped,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.cancel|invoice.create|invoice.list
+5000,grouped,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+5000,grouped,find the manual,knowledge.answer,1,knowledge.answer
+5000,grouped,where are your instructions?,knowledge.answer,1,knowledge.answer
+5000,grouped,walk me through billing,knowledge.answer,0,
+5000,grouped,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.send|invoice.create
+5000,grouped,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send
+5000,grouped,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.get
+5000,grouped,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment
+5000,grouped,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|capture.list|authorization.capture
+5000,grouped,reverse this charge,capture.refund,1,capture.refund
+5000,grouped,get order,order.get,1,order.get|order.create|order.update|order.capture|order.authorize
+5000,grouped,look up my purchase,order.get,1,order.get
+5000,grouped,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|webhook.update|webhook.delete
+5000,grouped,register callback,webhook.create,1,webhook.create
+5000,fusion,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+5000,fusion,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+5000,fusion,deliver an invoice,invoice.send,1,invoice.send|invoice.search|invoice.create|invoice.remind|invoice.list
+5000,fusion,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+5000,fusion,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+5000,fusion,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+5000,fusion,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+5000,fusion,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+5000,fusion,monthly turnover,report.sales,1,report.sales
+5000,fusion,sales report,report.sales,1,report.sales|report.balance|report.transactions
+5000,fusion,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.get|dispute.respond
+5000,fusion,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,fusion,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+5000,fusion,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,fusion,list disputes,dispute.list,3,payout.list|plan.list|dispute.list|product.list|invoice.list
+5000,fusion,What tools are available for managing invoices?,system.search,1,system.search|invoice.search|invoice.create|invoice.remind|invoice.send
+5000,fusion,What’s the status of my last request?,system.search,1,system.search|report.sales
+5000,fusion,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+5000,fusion,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+5000,fusion,what can you do?,system.search,0,
+5000,fusion,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.search|invoice.create|invoice.remind
+5000,fusion,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+5000,fusion,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+5000,fusion,where are your instructions?,knowledge.answer,1,knowledge.answer
+5000,fusion,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+5000,fusion,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|invoice.search|invoice.create|subscription.cancel
+5000,fusion,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+5000,fusion,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.suspend|subscription.create
+5000,fusion,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+5000,fusion,refund capture,capture.refund,1,capture.refund|order.capture|authorization.capture|capture.get|capture.list
+5000,fusion,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+5000,fusion,get order,order.get,1,order.get|payout.get|order.authorize|order.create|plan.get
+5000,fusion,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+5000,fusion,create webhook,webhook.create,1,webhook.create|webhook.list|payout.create|webhook.verify|webhook.get
+5000,fusion,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
+5000,diversified,Send an invoice for $50 to,invoice.send,1,invoice.send|invoice.cancel|invoice.create|invoice.search|invoice.list
+5000,diversified,Email my client a bill,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+5000,diversified,deliver an invoice,invoice.send,1,invoice.send|invoice.create|invoice.cancel|invoice.search|invoice.list
+5000,diversified,forward the billing statement,invoice.send,4,invoice.search|invoice.remind|invoice.record_payment|invoice.send|invoice.create
+5000,diversified,issue a bill to Lee,invoice.send,1,invoice.send|invoice.cancel|invoice.search|invoice.remind|invoice.record_payment
+5000,diversified,What was my total sales volume last month?,report.sales,1,report.sales|system.search
+5000,diversified,show gross revenue,report.sales,1,report.sales|payout.list|plan.list|product.list|invoice.list
+5000,diversified,how much did we sell?,report.sales,2,knowledge.answer|report.sales
+5000,diversified,monthly turnover,report.sales,1,report.sales
+5000,diversified,sales report,report.sales,1,report.sales|report.balance|report.transactions
+5000,diversified,Is there a dispute open from user_123?,dispute.list,1,dispute.list|dispute.get|dispute.accept|dispute.appeal|dispute.respond
+5000,diversified,any active claims?,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,diversified,show chargebacks,dispute.list,1,dispute.list|payout.list|plan.list|product.list|dispute.accept
+5000,diversified,pending cases for user_456,dispute.list,1,dispute.list|dispute.accept|dispute.appeal|dispute.respond|dispute.escalate
+5000,diversified,list disputes,dispute.list,1,dispute.list|payout.list|invoice.list|plan.list|subscription.list
+5000,diversified,What tools are available for managing invoices?,system.search,1,system.search|invoice.create|invoice.send|invoice.search|invoice.cancel
+5000,diversified,What’s the status of my last request?,system.search,1,system.search|report.sales
+5000,diversified,find supported operations,system.search,1,system.search|payout.get|plan.get|product.get|authorization.get
+5000,diversified,show request history,system.search,1,system.search|payout.list|plan.list|product.list|invoice.list
+5000,diversified,what can you do?,system.search,0,
+5000,diversified,How do I send an invoice?,knowledge.answer,2,invoice.send|knowledge.answer|invoice.create|invoice.cancel|invoice.search
+5000,diversified,explain the refund policy,knowledge.answer,1,knowledge.answer|capture.refund
+5000,diversified,find the manual,knowledge.answer,1,knowledge.answer|payout.get|plan.get|product.get|authorization.get
+5000,diversified,where are your instructions?,knowledge.answer,1,knowledge.answer
+5000,diversified,walk me through billing,knowledge.answer,0,invoice.search|invoice.remind|invoice.record_payment|invoice.create|invoice.list
+5000,diversified,cancel invoice,invoice.cancel,1,invoice.cancel|payout.cancel|subscription.cancel|invoice.search|invoice.send
+5000,diversified,void this bill,invoice.cancel,1,invoice.cancel|authorization.void|invoice.send|payout.cancel|invoice.search
+5000,diversified,cancel subscription,subscription.cancel,1,subscription.cancel|payout.cancel|invoice.cancel|subscription.create|subscription.suspend
+5000,diversified,stop recurring payments,subscription.cancel,1,subscription.cancel|invoice.record_payment|payout.cancel|authorization.void|subscription.suspend
+5000,diversified,refund capture,capture.refund,1,capture.refund|order.capture|capture.get|authorization.capture|capture.list
+5000,diversified,reverse this charge,capture.refund,1,capture.refund|authorization.capture|order.capture|capture.get|capture.list
+5000,diversified,get order,order.get,1,order.get|order.create|payout.get|order.update|order.authorize
+5000,diversified,look up my purchase,order.get,1,order.get|order.authorize|order.create|order.update|order.capture
+5000,diversified,create webhook,webhook.create,1,webhook.create|webhook.list|webhook.get|payout.create|webhook.update
+5000,diversified,register callback,webhook.create,1,webhook.create|payout.create|plan.create|product.create|webhook.verify
